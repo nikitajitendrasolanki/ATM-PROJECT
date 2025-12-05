@@ -1,0 +1,25 @@
+{
+  "mti": {
+    "0200": "Financial request",
+    "0210": "Financial response"
+  },
+  "fields": {
+    "2": "Primary Account Number (PAN)",
+    "3": "Processing Code",
+    "4": "Amount, transaction",
+    "7": "Transmission date & time",
+    "11": "STAN",
+    "41": "Card acceptor terminal ID",
+    "49": "Currency code",
+    "52": "PIN Data",
+    "55": "EMV data"
+  },
+  "response_codes": {
+    "00": "Approved",
+    "05": "Do not honour",
+    "51": "Insufficient funds",
+    "55": "Incorrect PIN",
+    "75": "PIN tries exceeded",
+    "96": "System malfunction"
+  }
+}

@@ -1,0 +1,31 @@
+/* ui/themes/hdfc_theme.qss */
+
+QWidget {
+    background-color: #ffffff;
+    font-family: Segoe UI, Arial;
+    font-size: 14px;
+}
+
+QLabel#title {
+    font-size: 26px;
+    font-weight: bold;
+    color: #c60000; /* HDFC Red */
+}
+
+QLabel#subtitle {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+}
+
+QPushButton {
+    background-color: #c60000;
+    color: #ffffff;
+    border: 2px solid #800000;
+    border-radius: 8px;
+    padding: 10px 18px;
+}
+
+QPushButton:hover {
+    background-color: #a50000;
+}
